@@ -1,0 +1,6 @@
+__pycache__/
+results/
+runs/
+eggs/
+Egg-detection-1/
+yolov8n.pt
